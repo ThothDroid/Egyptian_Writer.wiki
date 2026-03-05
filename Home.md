@@ -5,4 +5,4 @@
 Here you can read about all the different functionalities this application has.
 
 ## Getting started
-You can start with the [Quick installation guide](https://github.com/cristmasbox/Egyptian_Writer/wiki/1. Install) and then you can move on to the [Overview of the app](https://github.com/cristmasbox/Egyptian_Writer/wiki/2. Overview)
+You can start with the [Quick installation guide](https://github.com/cristmasbox/Egyptian_Writer/wiki/1.-Install) and then you can move on to the [Overview of the app](https://github.com/cristmasbox/Egyptian_Writer/wiki/2.-Overview)
