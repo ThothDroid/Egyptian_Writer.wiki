@@ -1,4 +1,5 @@
 [<img height="50" src="/ThothDroid/Egyptian_Writer/wiki/images/GetItOnGooglePlay_Badge_Web_color_English.svg"/>](https://play.google.com/store/apps/details?id=com.blueapps.egyptianwriter)
+[<img height="50" src="/ThothDroid/Egyptian_Writer/wiki/images/GetItOnGooglePlay_Badge_Web_color_English.svg"/>](https://play.google.com/store/apps/details?id=com.blueapps.egyptianwriter)
 
 # Welcome to the Egyptian Writer wiki!
 
